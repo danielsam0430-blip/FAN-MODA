@@ -1,0 +1,1723 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaTextil - Diseña tu estilo. Nosotros lo fabricamos.</title>
+    <meta name="description" content="Diseña polos y poleras personalizados en NovaTextil. Moda on-demand en Perú con envíos a nivel nacional." />
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NovaTextil - Diseña tu estilo. Nosotros lo fabricamos." />
+    <meta property="og:description" content="Moda personalizada on-demand en Perú. Diseña tus prendas con facilidad." />
+    <meta property="og:image" content="https://source.unsplash.com/featured/1200x630/?fashion,clothing" />
+    <meta property="og:url" content="https://novatextil.pe" />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NovaTextil - Diseña tu estilo. Nosotros lo fabricamos." />
+    <meta name="twitter:description" content="Moda personalizada on-demand en Perú. Diseña tus prendas con facilidad." />
+    <meta name="twitter:image" content="https://source.unsplash.com/featured/1200x630/?fashion,clothes" />
+    <!-- Favicon simple: small colored square -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%236C5CE7'/></svg>" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "NovaTextil",
+      "url": "https://novatextil.pe",
+      "logo": "https://source.unsplash.com/featured/200x200/?logo,fabric",
+      "sameAs": [
+        "https://instagram.com/novatextil",
+        "https://facebook.com/novatextil",
+        "https://tiktok.com/@novatextil"
+      ],
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+51999999999",
+        "contactType": "customer service",
+        "areaServed": "PE",
+        "availableLanguage": ["Spanish"]
+      }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Polo Blanco",
+      "image": "https://source.unsplash.com/featured/600x600/?tshirt,white",
+      "description": "Polo personalizado de algodón premium hecho a la medida.",
+      "sku": "POLO-BLANCO-001",
+      "brand": {
+        "@type": "Brand",
+        "name": "NovaTextil"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PEN",
+        "price": "49.90",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Polera Negra",
+      "image": "https://source.unsplash.com/featured/600x600/?hoodie,black",
+      "description": "Polera personalizada de algodón premium hecha a la medida.",
+      "sku": "POLERA-NEGRA-001",
+      "brand": {
+        "@type": "Brand",
+        "name": "NovaTextil"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "PEN",
+        "price": "89.90",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+    <style>
+        :root {
+            --color-primary: #1F1F1F;
+            --color-secondary: #FFFFFF;
+            --color-accent: #6C5CE7;
+            --color-emphasis: #FF6B6B;
+            --font-title: 'Poppins', sans-serif;
+            --font-text: 'Inter', sans-serif;
+            --transition: all 0.3s ease;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: var(--font-text);
+            background-color: var(--color-secondary);
+            color: var(--color-primary);
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        /* Typography */
+        h1, h2, h3, h4 {
+            font-family: var(--font-title);
+            margin: 0 0 0.5rem;
+            line-height: 1.2;
+        }
+        h1 { font-size: 2.2rem; }
+        h2 { font-size: 1.8rem; }
+        h3 { font-size: 1.5rem; }
+        p { margin-bottom: 1rem; }
+        /* Utility classes */
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+            transition: var(--transition);
+            font-family: var(--font-title);
+        }
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-secondary);
+        }
+        .btn-primary:hover {
+            background-color: #5846c5;
+        }
+        .btn-secondary {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+        }
+        .btn-secondary:hover {
+            background-color: #000000;
+        }
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.75rem;
+            background-color: var(--color-emphasis);
+            color: var(--color-secondary);
+            border-radius: 2px;
+            margin-right: 0.5rem;
+        }
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            width: 100%;
+            background-color: var(--color-secondary);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            z-index: 1000;
+        }
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+        }
+        .logo {
+            font-family: var(--font-title);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        nav a {
+            font-weight: 500;
+            padding: 0.5rem;
+            transition: var(--transition);
+        }
+        nav a:hover {
+            color: var(--color-accent);
+        }
+        .nav-mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+        }
+        .cart-icon {
+            position: relative;
+            cursor: pointer;
+        }
+        .cart-icon svg {
+            width: 1.5rem;
+            height: 1.5rem;
+        }
+        .cart-count {
+            position: absolute;
+            top: -0.4rem;
+            right: -0.4rem;
+            background-color: var(--color-emphasis);
+            color: var(--color-secondary);
+            border-radius: 50%;
+            font-size: 0.7rem;
+            padding: 0.1rem 0.3rem;
+        }
+        /* Mobile nav */
+        @media (max-width: 768px) {
+            nav {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 75%;
+                height: 100vh;
+                background-color: var(--color-secondary);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 1.5rem;
+                gap: 1rem;
+                transition: var(--transition);
+                box-shadow: -2px 0 10px rgba(0,0,0,0.05);
+            }
+            nav.open {
+                right: 0;
+            }
+            .nav-mobile-toggle {
+                display: block;
+            }
+            nav ul {
+                flex-direction: column;
+                width: 100%;
+            }
+        }
+        /* Hero */
+        .hero {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 6rem 0 4rem;
+        }
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .hero-text {
+            flex: 1;
+        }
+        .hero-text h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero-text p {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+        .hero-image {
+            flex: 1;
+        }
+        @media (max-width: 992px) {
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .hero-image {
+                width: 100%;
+            }
+        }
+        /* Section titles */
+        .section-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            color: var(--color-primary);
+        }
+        /* Collection */
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .product-card {
+            border: 1px solid rgba(0,0,0,0.05);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: var(--color-secondary);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+        }
+        .product-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        .product-image {
+            position: relative;
+            width: 100%;
+            padding-top: 100%; /* 1:1 ratio */
+            overflow: hidden;
+        }
+        .product-image img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .product-body {
+            padding: 1rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-name {
+            font-family: var(--font-title);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--color-primary);
+        }
+        .product-price {
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--color-accent);
+        }
+        .product-options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        .product-options select {
+            padding: 0.4rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        .product-footer {
+            margin-top: auto;
+        }
+        .product-badge {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            padding: 0.3rem 0.5rem;
+            font-size: 0.7rem;
+            border-radius: 3px;
+            background-color: var(--color-emphasis);
+            color: var(--color-secondary);
+            font-weight: 600;
+        }
+        /* Personalizador */
+        .customizer {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+        .preview-container {
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 8px;
+            padding: 1rem;
+            background-color: #f7f7f7;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            min-height: 350px;
+        }
+        .design-area {
+            position: relative;
+            width: 250px;
+            height: 300px;
+            background-color: #fff;
+            border: 1px dashed rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .design-area.custom-polo { /* default for t-shirt */ }
+        .design-area.custom-polera { /* default for hoodie */ }
+        .custom-element {
+            position: absolute;
+            cursor: move;
+        }
+        .controls {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+        }
+        .control-group label {
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+        .control-group input[type="file"] {
+            border: 1px solid rgba(0,0,0,0.1);
+            padding: 0.4rem;
+            border-radius: 4px;
+        }
+        .control-group input[type="text"],
+        .control-group select,
+        .control-group input[type="range"],
+        .control-group input[type="color"] {
+            padding: 0.4rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 4px;
+            width: 100%;
+        }
+        .range-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .subtotal {
+            font-weight: 600;
+            margin-top: 0.5rem;
+        }
+        .customizer-cta {
+            margin-top: 1rem;
+        }
+        @media (max-width: 992px) {
+            .customizer {
+                grid-template-columns: 1fr;
+            }
+            .preview-container {
+                justify-content: center;
+            }
+            .design-area {
+                margin: 0 auto;
+            }
+        }
+        /* Testimonials */
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            padding-bottom: 2rem;
+        }
+        .testimonial-card {
+            border: 1px solid rgba(0,0,0,0.05);
+            border-radius: 8px;
+            padding: 1rem;
+            background-color: #fafafa;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+            transition: var(--transition);
+        }
+        .testimonial-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .testimonial-name {
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+        }
+        .testimonial-city {
+            font-size: 0.85rem;
+            color: #777;
+            margin-bottom: 0.5rem;
+        }
+        .stars {
+            color: #FFC700;
+            margin-bottom: 0.5rem;
+        }
+        /* FAQ */
+        .faq-section {
+            max-width: 800px;
+            margin: 0 auto;
+            padding-bottom: 2rem;
+        }
+        .faq-item {
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            padding: 1rem 0;
+        }
+        .faq-item summary {
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .faq-item p {
+            margin-top: 0.5rem;
+            padding-right: 1rem;
+            font-size: 0.9rem;
+        }
+        /* Contact */
+        .contact-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding-bottom: 3rem;
+        }
+        .contact-section form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        .contact-section input, .contact-section textarea {
+            padding: 0.6rem;
+            border: 1px solid rgba(0,0,0,0.1);
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        .contact-section button {
+            max-width: 200px;
+        }
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        @media (max-width: 768px) {
+            .contact-section {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* Footer */
+        footer {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 2rem 0;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+        }
+        .footer-grid h4 {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+        .footer-grid ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer-grid li {
+            margin-bottom: 0.5rem;
+            font-size: 0.85rem;
+        }
+        .footer-bottom {
+            margin-top: 1.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.7);
+        }
+        /* Cart Panel */
+        .cart-panel {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            max-width: 380px;
+            height: 100vh;
+            background-color: var(--color-secondary);
+            box-shadow: -4px 0 10px rgba(0,0,0,0.1);
+            z-index: 2000;
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+        }
+        .cart-panel.open {
+            right: 0;
+        }
+        .cart-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+        }
+        .cart-header h3 {
+            font-size: 1.4rem;
+        }
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            padding: 1rem;
+        }
+        .cart-item {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            padding-bottom: 0.75rem;
+        }
+        .cart-item:last-child {
+            border-bottom: none;
+        }
+        .cart-item img {
+            width: 60px;
+            height: 60px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+        .cart-item-details {
+            flex: 1;
+        }
+        .cart-item-details h4 {
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+        .cart-item-details p {
+            margin: 0.1rem 0;
+            font-size: 0.8rem;
+            color: #555;
+        }
+        .cart-qty {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            margin-top: 0.3rem;
+        }
+        .cart-qty button {
+            width: 24px;
+            height: 24px;
+            border: 1px solid rgba(0,0,0,0.2);
+            background-color: #f5f5f5;
+            border-radius: 3px;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .cart-qty span {
+            font-size: 0.9rem;
+        }
+        .cart-footer {
+            padding: 1rem;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+        .totals {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.9rem;
+        }
+        .totals strong {
+            font-weight: 600;
+        }
+        .coupon-input {
+            display: flex;
+            gap: 0.5rem;
+        }
+        .coupon-input input {
+            flex: 1;
+            padding: 0.4rem;
+            border: 1px solid rgba(0,0,0,0.2);
+            border-radius: 4px;
+        }
+        .coupon-input button {
+            padding: 0.4rem 0.8rem;
+            border: none;
+            background-color: var(--color-accent);
+            color: var(--color-secondary);
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+        .checkout-btn {
+            padding: 0.6rem;
+            width: 100%;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        /* Overlay for cart */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+            z-index: 1500;
+        }
+        .overlay.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        /* Toast */
+        .toast-container {
+            position: fixed;
+            top: 1rem;
+            right: 1rem;
+            z-index: 3000;
+        }
+        .toast {
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 0.75rem 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: var(--transition);
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: var(--transition);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Cookie banner */
+        .cookie-banner {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: var(--color-primary);
+            color: var(--color-secondary);
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.85rem;
+            z-index: 500;
+        }
+        .cookie-banner button {
+            margin-left: 0.5rem;
+            padding: 0.4rem 0.8rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .cookie-banner .accept-btn {
+            background-color: var(--color-emphasis);
+            color: var(--color-secondary);
+        }
+        .cookie-banner .settings-btn {
+            background-color: var(--color-accent);
+            color: var(--color-secondary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner" aria-label="Aviso de cookies" role="dialog" hidden>
+        <span>Usamos cookies para mejorar tu experiencia. </span>
+        <div>
+            <button class="settings-btn" id="cookieConfigBtn">Configurar</button>
+            <button class="accept-btn" id="cookieAcceptBtn">Aceptar</button>
+        </div>
+    </div>
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+    <!-- Overlay for cart -->
+    <div class="overlay" id="overlay"></div>
+    <!-- Cart Panel -->
+    <div class="cart-panel" id="cartPanel" aria-label="Carrito de compras">
+        <div class="cart-header">
+            <h3>Tu carrito</h3>
+            <button id="closeCartBtn" aria-label="Cerrar carrito" style="background:none;border:none;font-size:1.5rem;cursor:pointer;">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="coupon-input">
+                <input type="text" id="couponInput" placeholder="Cupón" aria-label="Cupón" />
+                <button id="applyCouponBtn">Aplicar</button>
+            </div>
+            <div class="totals"><span>Subtotal</span><strong id="subtotalDisplay">S/0.00</strong></div>
+            <div class="totals"><span>Descuento</span><strong id="discountDisplay">S/0.00</strong></div>
+            <div class="totals"><span>Envío</span><strong id="shippingDisplay">S/12.00</strong></div>
+            <div class="totals"><span>Total</span><strong id="totalDisplay">S/0.00</strong></div>
+            <button class="checkout-btn" id="checkoutBtn">Finalizar por WhatsApp</button>
+        </div>
+    </div>
+    <header>
+        <div class="container header-inner">
+            <div class="logo"><a href="#inicio">NovaTextil</a></div>
+            <button class="nav-mobile-toggle" id="navToggle" aria-label="Abrir menú">&#9776;</button>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#coleccion">Colección</a></li>
+                    <li><a href="#personaliza">Personaliza</a></li>
+                    <li><a href="#opiniones">Opiniones</a></li>
+                    <li><a href="#preguntas">Preguntas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><button class="btn btn-primary" id="headerCTA">Comprar ahora</button></li>
+                    <li>
+                        <div class="cart-icon" id="cartIcon" aria-label="Carrito">
+                            <!-- simple cart icon as SVG -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h10.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            <span class="cart-count" id="cart-count">0</span>
+                        </div>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="inicio">
+        <!-- Hero Section -->
+        <section class="hero reveal" id="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Diseña tu estilo. Nosotros lo fabricamos.</h1>
+                    <p>Crea polos y poleras únicas con nuestro personalizador visual intuitivo. Moda local, calidad premium y entregas rápidas en todo el Perú.</p>
+                    <div class="hero-buttons">
+                        <a href="#personaliza" class="btn btn-primary">Empieza tu diseño</a>
+                        <a href="#coleccion" class="btn btn-secondary">Ver colección</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <!-- Hero image from Unsplash with keywords for t-shirt customization -->
+                    <img src="https://source.unsplash.com/featured/600x600/?custom-t-shirt,hoodie" alt="Mockup de prendas NovaTextil" loading="lazy" />
+                </div>
+            </div>
+        </section>
+        <!-- Collection Section -->
+        <section id="coleccion" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Colección Destacada</h2>
+                <div class="collection-grid" id="collectionGrid">
+                    <!-- Product cards (6 items) -->
+                    <div class="product-card" data-id="prod1" data-name="Polo Clásico" data-type="product" data-price="39.90">
+                        <div class="product-image">
+                            <span class="product-badge">Nuevo</span>
+                            <img src="https://source.unsplash.com/featured/400x400/?tshirt,white" alt="Polo Clásico" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Polo Clásico</div>
+                            <div class="product-price">S/39.90</div>
+                            <div class="product-options">
+                                <select aria-label="Talla" class="size-select">
+                                    <option value="S">Talla S</option>
+                                    <option value="M">Talla M</option>
+                                    <option value="L">Talla L</option>
+                                    <option value="XL">Talla XL</option>
+                                </select>
+                                <select aria-label="Color" class="color-select">
+                                    <option value="Blanco">Blanco</option>
+                                    <option value="Negro">Negro</option>
+                                    <option value="Gris">Gris</option>
+                                </select>
+                            </div>
+                            <div class="product-footer">
+                                <button class="btn btn-primary add-to-cart">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="prod2" data-name="Polo Moderno" data-type="product" data-price="44.90">
+                        <div class="product-image">
+                            <span class="product-badge">Más vendido</span>
+                            <img src="https://source.unsplash.com/featured/400x400/?tshirt,graphic" alt="Polo Moderno" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Polo Moderno</div>
+                            <div class="product-price">S/44.90</div>
+                            <div class="product-options">
+                                <select aria-label="Talla" class="size-select">
+                                    <option value="S">Talla S</option>
+                                    <option value="M">Talla M</option>
+                                    <option value="L">Talla L</option>
+                                    <option value="XL">Talla XL</option>
+                                </select>
+                                <select aria-label="Color" class="color-select">
+                                    <option value="Blanco">Blanco</option>
+                                    <option value="Negro">Negro</option>
+                                    <option value="Gris">Gris</option>
+                                </select>
+                            </div>
+                            <div class="product-footer">
+                                <button class="btn btn-primary add-to-cart">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="prod3" data-name="Polo Vintage" data-type="product" data-price="49.90">
+                        <div class="product-image">
+                            <img src="https://source.unsplash.com/featured/400x400/?tshirt,design" alt="Polo Vintage" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Polo Vintage</div>
+                            <div class="product-price">S/49.90</div>
+                            <div class="product-options">
+                                <select aria-label="Talla" class="size-select">
+                                    <option value="S">Talla S</option>
+                                    <option value="M">Talla M</option>
+                                    <option value="L">Talla L</option>
+                                    <option value="XL">Talla XL</option>
+                                </select>
+                                <select aria-label="Color" class="color-select">
+                                    <option value="Blanco">Blanco</option>
+                                    <option value="Negro">Negro</option>
+                                    <option value="Gris">Gris</option>
+                                </select>
+                            </div>
+                            <div class="product-footer">
+                                <button class="btn btn-primary add-to-cart">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="prod4" data-name="Polera Sport" data-type="product" data-price="79.90">
+                        <div class="product-image">
+                            <span class="product-badge">Nuevo</span>
+                            <img src="https://source.unsplash.com/featured/400x400/?hoodie,black" alt="Polera Sport" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Polera Sport</div>
+                            <div class="product-price">S/79.90</div>
+                            <div class="product-options">
+                                <select aria-label="Talla" class="size-select">
+                                    <option value="S">Talla S</option>
+                                    <option value="M">Talla M</option>
+                                    <option value="L">Talla L</option>
+                                    <option value="XL">Talla XL</option>
+                                </select>
+                                <select aria-label="Color" class="color-select">
+                                    <option value="Blanco">Blanco</option>
+                                    <option value="Negro">Negro</option>
+                                    <option value="Gris">Gris</option>
+                                </select>
+                            </div>
+                            <div class="product-footer">
+                                <button class="btn btn-primary add-to-cart">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="prod5" data-name="Polera Casual" data-type="product" data-price="84.90">
+                        <div class="product-image">
+                            <img src="https://source.unsplash.com/featured/400x400/?hoodie,gray" alt="Polera Casual" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Polera Casual</div>
+                            <div class="product-price">S/84.90</div>
+                            <div class="product-options">
+                                <select aria-label="Talla" class="size-select">
+                                    <option value="S">Talla S</option>
+                                    <option value="M">Talla M</option>
+                                    <option value="L">Talla L</option>
+                                    <option value="XL">Talla XL</option>
+                                </select>
+                                <select aria-label="Color" class="color-select">
+                                    <option value="Blanco">Blanco</option>
+                                    <option value="Negro">Negro</option>
+                                    <option value="Gris">Gris</option>
+                                </select>
+                            </div>
+                            <div class="product-footer">
+                                <button class="btn btn-primary add-to-cart">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="prod6" data-name="Polera Premium" data-type="product" data-price="89.90">
+                        <div class="product-image">
+                            <span class="product-badge">Más vendido</span>
+                            <img src="https://source.unsplash.com/featured/400x400/?hoodie,white" alt="Polera Premium" loading="lazy" />
+                        </div>
+                        <div class="product-body">
+                            <div class="product-name">Polera Premium</div>
+                            <div class="product-price">S/89.90</div>
+                            <div class="product-options">
+                                <select aria-label="Talla" class="size-select">
+                                    <option value="S">Talla S</option>
+                                    <option value="M">Talla M</option>
+                                    <option value="L">Talla L</option>
+                                    <option value="XL">Talla XL</option>
+                                </select>
+                                <select aria-label="Color" class="color-select">
+                                    <option value="Blanco">Blanco</option>
+                                    <option value="Negro">Negro</option>
+                                    <option value="Gris">Gris</option>
+                                </select>
+                            </div>
+                            <div class="product-footer">
+                                <button class="btn btn-primary add-to-cart">Agregar al carrito</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Personalizer Section -->
+        <section id="personaliza" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Personaliza tu prenda</h2>
+                <div class="customizer">
+                    <!-- Preview -->
+                    <div class="preview-container">
+                        <div class="design-area" id="designArea" aria-label="Área de diseño">
+                            <!-- Custom elements (image/text) inserted by JS -->
+                        </div>
+                    </div>
+                    <!-- Controls -->
+                    <div class="controls">
+                        <div class="control-group">
+                            <label for="garmentSelect">Tipo de prenda</label>
+                            <select id="garmentSelect">
+                                <option value="polo">Polo (S/49.90)</option>
+                                <option value="polera">Polera (S/89.90)</option>
+                            </select>
+                        </div>
+                        <div class="control-group">
+                            <label>Color de prenda</label>
+                            <div style="display:flex; gap:0.5rem;">
+                                <button type="button" class="btn" style="background-color:#ffffff;border:1px solid #ccc;width:32px;height:32px;" data-color="white" aria-label="Blanco"></button>
+                                <button type="button" class="btn" style="background-color:#1f1f1f;border:1px solid #ccc;width:32px;height:32px;" data-color="black" aria-label="Negro"></button>
+                                <button type="button" class="btn" style="background-color:#bfbfbf;border:1px solid #ccc;width:32px;height:32px;" data-color="gray" aria-label="Gris"></button>
+                            </div>
+                        </div>
+                        <div class="control-group">
+                            <label for="imageInput">Subir imagen (PNG/JPG, máx 10MB)</label>
+                            <input type="file" id="imageInput" accept="image/png, image/jpeg" />
+                        </div>
+                        <div class="control-group">
+                            <label for="textInput">Añadir texto</label>
+                            <input type="text" id="textInput" placeholder="Tu mensaje" />
+                        </div>
+                        <div class="control-group">
+                            <label for="fontSelect">Fuente</label>
+                            <select id="fontSelect">
+                                <option value="Poppins">Poppins</option>
+                                <option value="Inter">Inter</option>
+                                <option value="Arial">Arial</option>
+                            </select>
+                        </div>
+                        <div class="control-group">
+                            <label>Tamaño del texto</label>
+                            <div class="range-wrapper">
+                                <input type="range" id="sizeRange" min="12" max="72" value="24" />
+                                <span id="sizeValue">24px</span>
+                            </div>
+                        </div>
+                        <div class="control-group">
+                            <label for="colorPicker">Color del texto</label>
+                            <input type="color" id="colorPicker" value="#000000" />
+                        </div>
+                        <div class="subtotal">Subtotal: <span id="customSubtotal">S/49.90</span></div>
+                        <div class="customizer-cta">
+                            <button class="btn btn-primary" id="addCustomBtn">Añadir diseño al carrito</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Testimonios -->
+        <section id="opiniones" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Opiniones de nuestros clientes</h2>
+                <div class="testimonials">
+                    <div class="testimonial-card">
+                        <div class="testimonial-name">María P.</div>
+                        <div class="testimonial-city">Lima</div>
+                        <div class="stars">★★★★★</div>
+                        <p>Me encantó el servicio y la calidad de los polos. Llegó antes de lo esperado y el diseño quedó tal cual lo imaginé.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-name">Carlos V.</div>
+                        <div class="testimonial-city">Arequipa</div>
+                        <div class="stars">★★★★☆</div>
+                        <p>La polera es súper cómoda y el proceso de personalización fue muy sencillo. Definitivamente volveré a comprar.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-name">Luisa G.</div>
+                        <div class="testimonial-city">Trujillo</div>
+                        <div class="stars">★★★★★</div>
+                        <p>Excelente atención al cliente y productos de primera. Recomiendo NovaTextil a todos mis amigos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FAQ -->
+        <section id="preguntas" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Preguntas frecuentes</h2>
+                <div class="faq-section">
+                    <details class="faq-item" open>
+                        <summary>¿Cuánto tiempo toma la producción?</summary>
+                        <p>Las prendas personalizadas se producen en un plazo de 2 a 4 días hábiles. Recibirás una notificación cuando tu pedido esté listo para ser enviado.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Realizan envíos a nivel nacional?</summary>
+                        <p>Sí, enviamos a todo el Perú con tarifas planas y tiempos de entrega que varían según tu ubicación.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Cómo debo cuidar mi prenda personalizada?</summary>
+                        <p>Recomendamos lavar a mano o en ciclo delicado con agua fría y evitar el uso de secadora para preservar los colores y la impresión.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>¿Cuál es su política de cambios?</summary>
+                        <p>Aceptamos cambios dentro de los 7 días posteriores a la recepción si el producto presenta fallas de fabricación. No aceptamos cambios en productos personalizados a menos que exista un defecto.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <!-- Contact & Lead Capture -->
+        <section id="contacto" class="reveal">
+            <div class="container">
+                <h2 class="section-title">Contacto</h2>
+                <div class="contact-section">
+                    <form id="contactForm" novalidate>
+                        <input type="text" id="contactName" name="name" placeholder="Nombre" required />
+                        <input type="email" id="contactEmail" name="email" placeholder="Email" required />
+                        <input type="text" id="contactWhatsApp" name="whatsapp" placeholder="WhatsApp" />
+                        <textarea id="contactMessage" name="message" rows="4" placeholder="Mensaje"></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                        <a href="https://wa.me/51999999999?text=Hola%20NovaTextil" target="_blank" class="btn btn-secondary" style="margin-top:0.5rem;">Contactar por WhatsApp</a>
+                        <div id="formStatus" style="font-size:0.85rem;color:var(--color-emphasis);"></div>
+                    </form>
+                    <div class="contact-info">
+                        <p><strong>Email:</strong> contacto@novatextil.pe</p>
+                        <p><strong>Teléfono:</strong> +51 999 999 999</p>
+                        <p><strong>Dirección:</strong> Lima, Perú</p>
+                        <p>Síguenos en redes sociales:</p>
+                        <p>
+                            <a href="#" aria-label="Instagram" style="margin-right:0.5rem;">IG</a>
+                            <a href="#" aria-label="Facebook" style="margin-right:0.5rem;">FB</a>
+                            <a href="#" aria-label="TikTok">TT</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>NovaTextil</h4>
+                    <ul>
+                        <li>Moda personalizada on‑demand</li>
+                        <li>Producción local</li>
+                        <li>Calidad premium</li>
+                        <li>Entregas rápidas</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contáctanos</h4>
+                    <ul>
+                        <li>Email: contacto@novatextil.pe</li>
+                        <li>Teléfono: +51 999 999 999</li>
+                        <li>WhatsApp: +51 999 999 999</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Políticas</h4>
+                    <ul>
+                        <li><a href="#">Privacidad</a></li>
+                        <li><a href="#">Términos y condiciones</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Confianza</h4>
+                    <ul>
+                        <li>Pagos seguros</li>
+                        <li>Envío nacional</li>
+                        <li>Certificado SSL</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2025 NovaTextil. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+    <!-- JavaScript for interactivity -->
+    <script>
+    (function() {
+        'use strict';
+        // DOM elements
+        const nav = document.getElementById('nav');
+        const navToggle = document.getElementById('navToggle');
+        const overlay = document.getElementById('overlay');
+        const cartIcon = document.getElementById('cartIcon');
+        const cartPanel = document.getElementById('cartPanel');
+        const closeCartBtn = document.getElementById('closeCartBtn');
+        const cartItemsContainer = document.getElementById('cartItems');
+        const cartCount = document.getElementById('cart-count');
+        const subtotalDisplay = document.getElementById('subtotalDisplay');
+        const discountDisplay = document.getElementById('discountDisplay');
+        const shippingDisplay = document.getElementById('shippingDisplay');
+        const totalDisplay = document.getElementById('totalDisplay');
+        const couponInput = document.getElementById('couponInput');
+        const applyCouponBtn = document.getElementById('applyCouponBtn');
+        const checkoutBtn = document.getElementById('checkoutBtn');
+        const headerCTA = document.getElementById('headerCTA');
+        // Customizer elements
+        const garmentSelect = document.getElementById('garmentSelect');
+        const designArea = document.getElementById('designArea');
+        const imageInput = document.getElementById('imageInput');
+        const textInput = document.getElementById('textInput');
+        const fontSelect = document.getElementById('fontSelect');
+        const sizeRange = document.getElementById('sizeRange');
+        const sizeValue = document.getElementById('sizeValue');
+        const colorPicker = document.getElementById('colorPicker');
+        const customSubtotalEl = document.getElementById('customSubtotal');
+        const addCustomBtn = document.getElementById('addCustomBtn');
+        // Cookie banner elements
+        const cookieBanner = document.getElementById('cookieBanner');
+        const cookieAcceptBtn = document.getElementById('cookieAcceptBtn');
+        const cookieConfigBtn = document.getElementById('cookieConfigBtn');
+        // Toast container
+        const toastContainer = document.getElementById('toastContainer');
+        // State
+        let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+        let couponApplied = JSON.parse(localStorage.getItem('couponApplied') || 'null');
+        // Base prices
+        const BASE_PRICE = { polo: 49.9, polera: 89.9 };
+        const IMAGE_EXTRA = 9.9;
+        const TEXT_EXTRA = 4.9;
+        const SHIPPING_COST = 12.0;
+        // Customizer state
+        let selectedGarment = garmentSelect.value; // 'polo' or 'polera'
+        let selectedColor = 'white';
+        let uploadedImage = null;
+        let textElement = null;
+        let imageElement = null;
+        // ----- UI Helpers -----
+        function showToast(message) {
+            const toast = document.createElement('div');
+            toast.className = 'toast';
+            toast.textContent = message;
+            toastContainer.appendChild(toast);
+            setTimeout(() => {
+                toast.classList.add('show');
+            }, 10);
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+        function updateCartCount() {
+            const count = cart.reduce((sum, item) => sum + item.qty, 0);
+            cartCount.textContent = count;
+        }
+        function saveCart() {
+            localStorage.setItem('cart', JSON.stringify(cart));
+        }
+        function saveCoupon() {
+            localStorage.setItem('couponApplied', JSON.stringify(couponApplied));
+        }
+        function openCart() {
+            cartPanel.classList.add('open');
+            overlay.classList.add('show');
+            renderCart();
+        }
+        function closeCart() {
+            cartPanel.classList.remove('open');
+            overlay.classList.remove('show');
+        }
+        function toggleNav() {
+            nav.classList.toggle('open');
+        }
+        function calculateTotals() {
+            let subtotal = 0;
+            cart.forEach(item => {
+                subtotal += item.price * item.qty;
+            });
+            const discount = couponApplied ? subtotal * 0.1 : 0;
+            const total = subtotal - discount + SHIPPING_COST;
+            subtotalDisplay.textContent = 'S/' + subtotal.toFixed(2);
+            discountDisplay.textContent = '-S/' + discount.toFixed(2);
+            shippingDisplay.textContent = 'S/' + SHIPPING_COST.toFixed(2);
+            totalDisplay.textContent = 'S/' + total.toFixed(2);
+        }
+        function renderCart() {
+            cartItemsContainer.innerHTML = '';
+            if (cart.length === 0) {
+                const emptyMsg = document.createElement('p');
+                emptyMsg.textContent = 'Tu carrito está vacío.';
+                emptyMsg.style.textAlign = 'center';
+                emptyMsg.style.padding = '1rem';
+                cartItemsContainer.appendChild(emptyMsg);
+                calculateTotals();
+                return;
+            }
+            cart.forEach((item, index) => {
+                const itemEl = document.createElement('div');
+                itemEl.className = 'cart-item';
+                const imgEl = document.createElement('img');
+                imgEl.src = item.preview || item.image || 'https://source.unsplash.com/featured/60x60/?fabric';
+                imgEl.alt = item.name;
+                itemEl.appendChild(imgEl);
+                const detailsEl = document.createElement('div');
+                detailsEl.className = 'cart-item-details';
+                const nameEl = document.createElement('h4');
+                nameEl.textContent = item.name;
+                detailsEl.appendChild(nameEl);
+                if (item.size) {
+                    const sizeEl = document.createElement('p');
+                    sizeEl.textContent = 'Talla: ' + item.size;
+                    detailsEl.appendChild(sizeEl);
+                }
+                if (item.color) {
+                    const colorEl = document.createElement('p');
+                    colorEl.textContent = 'Color: ' + item.color;
+                    detailsEl.appendChild(colorEl);
+                }
+                const priceEl = document.createElement('p');
+                priceEl.textContent = 'Precio: S/' + item.price.toFixed(2);
+                detailsEl.appendChild(priceEl);
+                const qtyContainer = document.createElement('div');
+                qtyContainer.className = 'cart-qty';
+                const minusBtn = document.createElement('button');
+                minusBtn.textContent = '-';
+                minusBtn.setAttribute('aria-label', 'Disminuir cantidad');
+                const qtySpan = document.createElement('span');
+                qtySpan.textContent = item.qty;
+                const plusBtn = document.createElement('button');
+                plusBtn.textContent = '+';
+                plusBtn.setAttribute('aria-label', 'Aumentar cantidad');
+                const removeBtn = document.createElement('button');
+                removeBtn.textContent = '✕';
+                removeBtn.setAttribute('aria-label', 'Eliminar del carrito');
+                removeBtn.style.marginLeft = '0.5rem';
+                removeBtn.style.backgroundColor = 'transparent';
+                removeBtn.style.border = 'none';
+                removeBtn.style.fontSize = '1rem';
+                removeBtn.style.cursor = 'pointer';
+                // Event listeners for qty and remove
+                minusBtn.addEventListener('click', () => {
+                    if (item.qty > 1) {
+                        item.qty--;
+                    } else {
+                        cart.splice(index, 1);
+                    }
+                    saveCart();
+                    updateCartCount();
+                    renderCart();
+                });
+                plusBtn.addEventListener('click', () => {
+                    item.qty++;
+                    saveCart();
+                    updateCartCount();
+                    renderCart();
+                });
+                removeBtn.addEventListener('click', () => {
+                    cart.splice(index, 1);
+                    saveCart();
+                    updateCartCount();
+                    renderCart();
+                });
+                qtyContainer.appendChild(minusBtn);
+                qtyContainer.appendChild(qtySpan);
+                qtyContainer.appendChild(plusBtn);
+                qtyContainer.appendChild(removeBtn);
+                detailsEl.appendChild(qtyContainer);
+                itemEl.appendChild(detailsEl);
+                cartItemsContainer.appendChild(itemEl);
+            });
+            calculateTotals();
+        }
+        function applyCoupon() {
+            const code = couponInput.value.trim().toUpperCase();
+            if (code === 'NOVA10' && !couponApplied) {
+                couponApplied = true;
+                saveCoupon();
+                showToast('Cupón aplicado: 10% de descuento');
+            } else if (code !== 'NOVA10') {
+                showToast('Cupón inválido');
+            } else if (couponApplied) {
+                showToast('Cupón ya aplicado');
+            }
+            calculateTotals();
+        }
+        // Add product from collection to cart
+        function attachProductListeners() {
+            const productButtons = document.querySelectorAll('.add-to-cart');
+            productButtons.forEach(btn => {
+                btn.addEventListener('click', e => {
+                    const card = e.target.closest('.product-card');
+                    const id = card.getAttribute('data-id');
+                    const name = card.getAttribute('data-name');
+                    const price = parseFloat(card.getAttribute('data-price'));
+                    const size = card.querySelector('.size-select').value;
+                    const color = card.querySelector('.color-select').value;
+                    const image = card.querySelector('img').src;
+                    // Check if item already exists with same id/size/color
+                    const existing = cart.find(item => item.id === id && item.size === size && item.color === color);
+                    if (existing) {
+                        existing.qty++;
+                    } else {
+                        cart.push({ id, name, type:'product', size, color, price, qty: 1, image });
+                    }
+                    saveCart();
+                    updateCartCount();
+                    showToast('Producto añadido al carrito');
+                });
+            });
+        }
+        // Customizer functions
+        function updateCustomSubtotal() {
+            let price = BASE_PRICE[selectedGarment];
+            if (uploadedImage) price += IMAGE_EXTRA;
+            if (textElement && textElement.textContent.trim() !== '') price += TEXT_EXTRA;
+            customSubtotalEl.textContent = 'S/' + price.toFixed(2);
+        }
+        // Dragging logic for custom elements
+        let activeDrag = null;
+        let dragOffsetX = 0;
+        let dragOffsetY = 0;
+        function startDrag(e) {
+            activeDrag = e.target;
+            const rect = activeDrag.getBoundingClientRect();
+            dragOffsetX = e.clientX - rect.left;
+            dragOffsetY = e.clientY - rect.top;
+            document.addEventListener('mousemove', onDrag);
+            document.addEventListener('mouseup', endDrag);
+        }
+        function onDrag(e) {
+            if (!activeDrag) return;
+            const parentRect = designArea.getBoundingClientRect();
+            let x = e.clientX - parentRect.left - dragOffsetX;
+            let y = e.clientY - parentRect.top - dragOffsetY;
+            // Boundaries
+            const maxX = parentRect.width - activeDrag.offsetWidth;
+            const maxY = parentRect.height - activeDrag.offsetHeight;
+            if (x < 0) x = 0;
+            if (y < 0) y = 0;
+            if (x > maxX) x = maxX;
+            if (y > maxY) y = maxY;
+            activeDrag.style.left = x + 'px';
+            activeDrag.style.top = y + 'px';
+        }
+        function endDrag() {
+            document.removeEventListener('mousemove', onDrag);
+            document.removeEventListener('mouseup', endDrag);
+            activeDrag = null;
+        }
+        // Handle garment select
+        garmentSelect.addEventListener('change', () => {
+            selectedGarment = garmentSelect.value;
+            updateCustomSubtotal();
+        });
+        // Handle color selection buttons
+        const colorButtons = document.querySelectorAll('[data-color]');
+        colorButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                selectedColor = btn.getAttribute('data-color');
+                // Change background color of design area to simulate garment color
+                let bg;
+                if (selectedColor === 'white') bg = '#ffffff';
+                else if (selectedColor === 'black') bg = '#1f1f1f';
+                else if (selectedColor === 'gray') bg = '#bfbfbf';
+                designArea.style.backgroundColor = bg;
+            });
+        });
+        // Handle image upload
+        imageInput.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            if (!['image/png','image/jpeg'].includes(file.type)) {
+                showToast('Formato no soportado. Usa PNG o JPG.');
+                imageInput.value = '';
+                return;
+            }
+            if (file.size > 10 * 1024 * 1024) {
+                showToast('El archivo excede 10MB.');
+                imageInput.value = '';
+                return;
+            }
+            const reader = new FileReader();
+            reader.onload = function(evt) {
+                uploadedImage = new Image();
+                uploadedImage.onload = () => {
+                    if (!imageElement) {
+                        imageElement = document.createElement('img');
+                        imageElement.className = 'custom-element';
+                        imageElement.style.width = '100px';
+                        imageElement.style.height = 'auto';
+                        imageElement.style.top = '10px';
+                        imageElement.style.left = '10px';
+                        imageElement.setAttribute('aria-label','Imagen personalizada');
+                        imageElement.addEventListener('mousedown', startDrag);
+                        designArea.appendChild(imageElement);
+                    }
+                    imageElement.src = evt.target.result;
+                    updateCustomSubtotal();
+                };
+                uploadedImage.src = evt.target.result;
+            };
+            reader.readAsDataURL(file);
+        });
+        // Handle text input
+        textInput.addEventListener('input', () => {
+            const text = textInput.value;
+            if (text.trim() === '') {
+                if (textElement) {
+                    textElement.remove();
+                    textElement = null;
+                }
+            } else {
+                if (!textElement) {
+                    textElement = document.createElement('div');
+                    textElement.className = 'custom-element';
+                    textElement.style.top = '150px';
+                    textElement.style.left = '10px';
+                    textElement.style.whiteSpace = 'pre';
+                    textElement.style.cursor = 'move';
+                    textElement.addEventListener('mousedown', startDrag);
+                    designArea.appendChild(textElement);
+                }
+                textElement.textContent = text;
+                textElement.style.fontFamily = fontSelect.value;
+                textElement.style.fontSize = sizeRange.value + 'px';
+                textElement.style.color = colorPicker.value;
+            }
+            updateCustomSubtotal();
+        });
+        // Handle font select
+        fontSelect.addEventListener('change', () => {
+            if (textElement) {
+                textElement.style.fontFamily = fontSelect.value;
+            }
+        });
+        // Handle size range
+        sizeRange.addEventListener('input', () => {
+            sizeValue.textContent = sizeRange.value + 'px';
+            if (textElement) {
+                textElement.style.fontSize = sizeRange.value + 'px';
+            }
+        });
+        // Handle color picker
+        colorPicker.addEventListener('input', () => {
+            if (textElement) {
+                textElement.style.color = colorPicker.value;
+            }
+        });
+        // Add custom design to cart
+        addCustomBtn.addEventListener('click', () => {
+            // Generate snapshot of design area
+            // Create a canvas to draw preview
+            const canvas = document.createElement('canvas');
+            canvas.width = designArea.clientWidth;
+            canvas.height = designArea.clientHeight;
+            const ctx = canvas.getContext('2d');
+            // Fill garment background color
+            ctx.fillStyle = designArea.style.backgroundColor || '#ffffff';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            // Draw uploaded image
+            const drawImageAndText = () => {
+                const promises = [];
+                if (imageElement) {
+                    promises.push(new Promise(resolve => {
+                        const img = new Image();
+                        img.crossOrigin = 'anonymous';
+                        img.onload = () => {
+                            const x = parseFloat(imageElement.style.left);
+                            const y = parseFloat(imageElement.style.top);
+                            const w = imageElement.offsetWidth;
+                            const h = imageElement.offsetHeight;
+                            ctx.drawImage(img, x, y, w, h);
+                            resolve();
+                        };
+                        img.src = imageElement.src;
+                    }));
+                }
+                if (textElement) {
+                    promises.push(new Promise(resolve => {
+                        ctx.font = `${textElement.style.fontSize} ${textElement.style.fontFamily}`;
+                        ctx.fillStyle = textElement.style.color;
+                        const x = parseFloat(textElement.style.left);
+                        const y = parseFloat(textElement.style.top) + parseInt(textElement.style.fontSize);
+                        ctx.fillText(textElement.textContent, x, y);
+                        resolve();
+                    }));
+                }
+                Promise.all(promises).then(() => {
+                    const dataURL = canvas.toDataURL('image/png');
+                    const itemName = `Diseño personalizado - ${selectedGarment === 'polo' ? 'Polo' : 'Polera'}`;
+                    let price = BASE_PRICE[selectedGarment];
+                    if (imageElement) price += IMAGE_EXTRA;
+                    if (textElement && textElement.textContent.trim() !== '') price += TEXT_EXTRA;
+                    const item = {
+                        id: 'custom-' + Date.now(),
+                        name: itemName,
+                        type: 'custom',
+                        garment: selectedGarment,
+                        color: selectedColor,
+                        price: price,
+                        qty: 1,
+                        preview: dataURL
+                    };
+                    cart.push(item);
+                    saveCart();
+                    updateCartCount();
+                    updateCustomSubtotal();
+                    showToast('Diseño personalizado añadido al carrito');
+                });
+            };
+            drawImageAndText();
+        });
+        // Nav toggle event
+        navToggle.addEventListener('click', toggleNav);
+        // CTA header button scroll to personalizer
+        headerCTA.addEventListener('click', () => {
+            document.getElementById('personaliza').scrollIntoView({ behavior:'smooth' });
+        });
+        // Cart open/close events
+        cartIcon.addEventListener('click', openCart);
+        closeCartBtn.addEventListener('click', closeCart);
+        overlay.addEventListener('click', closeCart);
+        // Coupon apply
+        applyCouponBtn.addEventListener('click', applyCoupon);
+        // Checkout via WhatsApp
+        checkoutBtn.addEventListener('click', () => {
+            if (cart.length === 0) {
+                showToast('Tu carrito está vacío');
+                return;
+            }
+            // Build order summary
+            let message = '¡Hola NovaTextil!%0AQuisiera realizar el siguiente pedido:%0A';
+            cart.forEach(item => {
+                let line = `- ${item.name}`;
+                if (item.size) line += `, Talla ${item.size}`;
+                if (item.color) line += `, Color ${item.color}`;
+                line += ` (x${item.qty})%0A`;
+                message += line;
+            });
+            // Totals
+            const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+            const discount = couponApplied ? subtotal * 0.1 : 0;
+            const total = subtotal - discount + SHIPPING_COST;
+            message += `%0ASubtotal: S/${subtotal.toFixed(2)}`;
+            if (couponApplied) message += `%0ADescuento: -S/${discount.toFixed(2)}`;
+            message += `%0AEnvío: S/${SHIPPING_COST.toFixed(2)}`;
+            message += `%0ATotal: S/${total.toFixed(2)}`;
+            // User info if available from contact form
+            const name = localStorage.getItem('contactName');
+            const city = localStorage.getItem('contactCity');
+            if (name) message += `%0A%0ACliente: ${name}`;
+            if (city) message += `%0ACiudad: ${city}`;
+            const url = `https://wa.me/51999999999?text=${message}`;
+            window.open(url, '_blank');
+        });
+        // Contact form submission
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = contactForm.name.value.trim();
+                const email = contactForm.email.value.trim();
+                const whatsapp = contactForm.whatsapp.value.trim();
+                const message = contactForm.message.value.trim();
+                if (!name || !email) {
+                    document.getElementById('formStatus').textContent = 'Por favor completa los campos requeridos.';
+                    return;
+                }
+                // Save contact info to localStorage
+                localStorage.setItem('contactName', name);
+                localStorage.setItem('contactCity', '');
+                document.getElementById('formStatus').textContent = 'Gracias por contactarnos. Te responderemos pronto.';
+                contactForm.reset();
+            });
+        }
+        // Intersection Observer for reveal animations
+        const observer = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+        // Cookie banner logic
+        function checkCookieConsent() {
+            const consent = localStorage.getItem('cookieConsent');
+            if (!consent) {
+                cookieBanner.hidden = false;
+            }
+        }
+        cookieAcceptBtn.addEventListener('click', () => {
+            localStorage.setItem('cookieConsent', 'accepted');
+            cookieBanner.hidden = true;
+        });
+        cookieConfigBtn.addEventListener('click', () => {
+            showToast('Función de configuración de cookies próximamente');
+        });
+        // Initialize
+        attachProductListeners();
+        updateCartCount();
+        checkCookieConsent();
+        if (couponApplied) {
+            calculateTotals();
+        }
+    })();
+    </script>
+</body>
+</html>
